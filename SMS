@@ -16,7 +16,7 @@ from discord import app_commands,ui
 token = "None" # โทเค็นบอท
 server = 11462449332921937416 # <--- ไอดีเซิร์ฟเวอร์ของเรา
 spam_max = 100 # <--- จำนวนการยิงเบอร์สูงสุด
-title_ui = "GUlnw | ยิงเบอร์ตัวลาบ" # <--- ชื่อ Title ในที่กรอกเบอร์และจำนวน (Modal)
+title_ui = "MELVEX HUB | ยิงเบอร์ตัวลาบ" # <--- ชื่อ Title ในที่กรอกเบอร์และจำนวน (Modal)
 des = "ไว้ยิงเบอร์พวกลาบๆ" # ข้อความอธิบายในส่วนของ Embed
 label = "Click Me!" # ชื่อปุ่มกดยิงเบอร์
 url = "xxxxxx" # <--- Url รูปภาพ
